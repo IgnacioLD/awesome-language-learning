@@ -58,6 +58,7 @@ Resources for learning English, organized by skill and CEFR level.
 
 ### A2-B1 (Elementary to Intermediate)
 - [ESL Cyber Listening Lab](https://www.esl-lab.com/) - Listening quizzes for various topics.
+- [Mipha](https://mipha.ai/) - Learn English from real YouTube videos with human-reviewed subtitles, tap-to-replay from any word, slow playback, and a translation and explanations in your native language (12 languages). Freemium.
 
 ### B2-C2 (Upper Intermediate to Advanced)
 - [TED Talks](https://www.ted.com/) - Watch and listen to presentations on a wide range of topics. Use subtitles for support.
