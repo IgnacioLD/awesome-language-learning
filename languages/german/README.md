@@ -22,3 +22,7 @@ Resources for learning German, organized by skill.
 
 - [Leo](https://dict.leo.org/) - German-English dictionary with verb tables and active forums.
 - [Duden](https://www.duden.de/) - The authoritative dictionary of the German language.
+
+## Reading & Writing
+
+- [LinguaDrop](https://linguadrop.com/en/articles/free-reading/german#german-a2-lesson) - Free German A2 story about a delayed train with optional English translation, vocabulary and a three-question quiz.
