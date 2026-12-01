@@ -147,6 +147,7 @@ Each language has its own folder with resources organized by skill and CEFR leve
 - [Portuguese](languages/portuguese/)
 - [Russian](languages/russian/)
 - [Spanish](languages/spanish/)
+- [Thai](languages/thai/)
 - [Turkish](languages/turkish/)
 
 Is your language missing? [Open a pull request](CONTRIBUTING.md) and add it.
