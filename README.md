@@ -59,6 +59,7 @@
 - [LyricGlow](https://github.com/ateymoori/lyricglow) - Free, open-source macOS menu bar app that shows synced Spotify and Apple Music lyrics word by word, with a translation into any of 43 languages underneath.
 - [OpenExam Hub](https://openexamhub.org/) - Free day-by-day study plans for TEF Canada, TCF, IELTS, TOEFL, CELPIP, Goethe and DELE, built from official free resources, with CLB score and CRS points tools. Account required to generate a plan.
 - [Metheus](https://metheus.app/) - Chrome extension that adds dual subtitles and word lookups to Netflix and YouTube and saves words to spaced-repetition decks. Also has a book reader for PDF, EPUB and TXT and 1,000-word courses in 10 languages. Free extension, paid Premium for complete courses.
+- [PolyChat](https://www.polychatapp.com/) - Courses from A1 to C2 in 17 languages with custom lessons, games and an AI chat tutor, on iOS, Android and the web. Free lessons without an energy system, with ads and a paid Plus subscription.
 
 ### Free Courses & Audio
 
