@@ -59,7 +59,9 @@
 - [LyricGlow](https://github.com/ateymoori/lyricglow) - Free, open-source macOS menu bar app that shows synced Spotify and Apple Music lyrics word by word, with a translation into any of 43 languages underneath.
 - [OpenExam Hub](https://openexamhub.org/) - Free day-by-day study plans for TEF Canada, TCF, IELTS, TOEFL, CELPIP, Goethe and DELE, built from official free resources, with CLB score and CRS points tools. Account required to generate a plan.
 - [Metheus](https://metheus.app/) - Chrome extension that adds dual subtitles and word lookups to Netflix and YouTube and saves words to spaced-repetition decks. Also has a book reader for PDF, EPUB and TXT and 1,000-word courses in 10 languages. Free extension, paid Premium for complete courses.
-- [typereader](https://typereader.org/) - Reader for learning French, English, Spanish, German or Russian with more than 2,500 classic books graded from A1 to C2, over 1,400 of them with an audiobook that highlights each word as it is read. Tap a word for its translation, save it and review it with spaced repetition or export it to Anki. Free, on the web and Android.
+- [PolyChat](https://www.polychatapp.com/) - Courses from A1 to C2 in 17 languages with custom lessons, games and an AI chat tutor, on iOS, Android and the web. Free lessons without an energy system, with ads and a paid Plus subscription.
+- [Melingva](https://melingva.com/) - Vocabulary app for English, French, Spanish and German where you type the missing word in real-life sentences, reviewed with spaced repetition. On the web, iOS and Android. Free with a daily limit on new words, paid Member plan.
+- [typereader](https://typereader.org/) - Reader for learning French, English, Spanish, German or Russian with more than 2,500 classic books graded from A1 to C2, over 1,400 of them with audiobooks that highlight each word as it is read. Tap a word to translate it, then review it or export it to Anki. Free, on the web and Android.
 
 ### Free Courses & Audio
 
@@ -147,6 +149,7 @@ Each language has its own folder with resources organized by skill and CEFR leve
 - [Portuguese](languages/portuguese/)
 - [Russian](languages/russian/)
 - [Spanish](languages/spanish/)
+- [Thai](languages/thai/)
 - [Turkish](languages/turkish/)
 
 Is your language missing? [Open a pull request](CONTRIBUTING.md) and add it.
