@@ -18,7 +18,7 @@ Resources for learning English, organized by skill and CEFR level.
 - [Cambridge English](https://www.cambridgeenglish.org/) - Official vocabulary lists for advanced levels.
 - [Anki](https://apps.ankiweb.net/) - Use spaced repetition with advanced English vocabulary decks.
 - [Lexkite](https://lexkite.com/en/) - Free English vocabulary app with spaced-repetition flashcards, word meanings in 15 languages and a level test.
-- [IDEA.org dictionary](https://www.idea.org) - English-to-English dictionary showing each word's senses with their related words, opposites, and how familiar the word is. Free with ads.
+- [IDEA.org dictionary](https://www.idea.org/) - Free English dictionary that groups related words by each sense of a word, with AI-written definitions. Some pages may show ads.
 
 ## Grammar
 
@@ -59,6 +59,7 @@ Resources for learning English, organized by skill and CEFR level.
 
 ### A2-B1 (Elementary to Intermediate)
 - [ESL Cyber Listening Lab](https://www.esl-lab.com/) - Listening quizzes for various topics.
+- [Mipha](https://mipha.ai/) - Web app for learning English with handpicked videos, with subtitles you can tap to replay from any word, slower playback, translations and explanations. Free plan, paid Pro for unlimited full explanations, practice and scheduled reviews.
 
 ### B2-C2 (Upper Intermediate to Advanced)
 - [TED Talks](https://www.ted.com/) - Watch and listen to presentations on a wide range of topics. Use subtitles for support.
