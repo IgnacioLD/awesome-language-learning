@@ -18,6 +18,7 @@ Resources for learning English, organized by skill and CEFR level.
 - [Cambridge English](https://www.cambridgeenglish.org/) - Official vocabulary lists for advanced levels.
 - [Anki](https://apps.ankiweb.net/) - Use spaced repetition with advanced English vocabulary decks.
 - [Lexkite](https://lexkite.com/en/) - Free English vocabulary app with spaced-repetition flashcards, word meanings in 15 languages and a level test.
+- [IDEA.org dictionary](https://www.idea.org) - English-to-English dictionary showing each word's senses with their related words, opposites, and how familiar the word is. Free with ads.
 
 ## Grammar
 
