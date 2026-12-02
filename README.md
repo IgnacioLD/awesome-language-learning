@@ -145,6 +145,7 @@ Each language has its own folder with resources organized by skill and CEFR leve
 - [Japanese](languages/japanese/)
 - [Korean](languages/korean/)
 - [Mandarin Chinese](languages/mandarin-chinese/)
+- [Na'vi](languages/navi/)
 - [Persian](languages/persian/)
 - [Portuguese](languages/portuguese/)
 - [Russian](languages/russian/)
