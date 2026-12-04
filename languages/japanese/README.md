@@ -21,6 +21,7 @@ Resources for learning Japanese, organized by skill.
 ## Reading
 
 - [NHK News Web Easy](https://www3.nhk.or.jp/news/easy/) - Daily news articles rewritten in simple Japanese, with furigana and audio.
+- [JLPT Read](https://jlptread.com/) - Graded Japanese reading stories across JLPT N5–N1 (two levels per story) with optional furigana, audio, tap-to-lookup dictionary, translations, and free kana/kanji stroke and worksheet tools. Free daily reading (5 articles/day), optional Pro.
 
 ## Vocabulary & Kanji
 
