@@ -11,3 +11,11 @@ Resources for learning Persian, organized by skill.
 ## Vocabulary & Dictionaries
 
 - [Finglish Persian phrasebook](https://learnfinglish.com/tools/phrasebook) - Free phrasebook of 400+ everyday words and phrases in English letters with audio, no signup.
+
+## Pronunciation
+
+- [Finglish Persian text to speech](https://learnfinglish.com/tools/persian-audio) - Type Persian script, Finglish or English and hear it read by native Persian voices, with MP3 download. Free with a daily limit.
+
+## Reading & Writing
+
+- [Finglish to Farsi converter](https://learnfinglish.com/tools/finglish-to-farsi) - Converts Persian written in English letters to Persian script and back. Free with a daily limit.
