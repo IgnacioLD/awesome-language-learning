@@ -8,6 +8,7 @@ Resources for learning Dutch, organized by skill.
 
 - [Learn Dutch with Bart de Pau](https://www.learndutch.org/) - Free video lessons and online courses, from beginner to advanced.
 - [Duolingo Dutch](https://www.duolingo.com/course/nl/en/Learn-Dutch) - Gamified course for building basic vocabulary and grammar.
+- [Kleurvos](https://kleurvos.com/en/) - Dutch learning game for children aged 3 to 10 who speak English, with listening games, a phonics-based reading path, storybooks and a parents' progress page. Free to start, on iPad, Android and the web.
 
 ## Grammar
 
