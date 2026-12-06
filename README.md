@@ -62,6 +62,7 @@
 - [PolyChat](https://www.polychatapp.com/) - Courses from A1 to C2 in 17 languages with custom lessons, games and an AI chat tutor, on iOS, Android and the web. Free lessons without an energy system, with ads and a paid Plus subscription.
 - [Melingva](https://melingva.com/) - Vocabulary app for English, French, Spanish and German where you type the missing word in real-life sentences, reviewed with spaced repetition. On the web, iOS and Android. Free with a daily limit on new words, paid Member plan.
 - [typereader](https://typereader.org/) - Reader for learning French, English, Spanish, German or Russian with more than 2,500 classic books graded from A1 to C2, over 1,400 of them with audiobooks that highlight each word as it is read. Tap a word to translate it, then review it or export it to Anki. Free, on the web and Android.
+- [KioskNews](https://kiosknews.app/) - Free newsstand with headlines from 257 publishers in 41 countries, each shown in the language its paper publishes in, with the interface in any of 17 languages. Every headline links to the original article, and a reader can choose to open an article through Google Translate. No account needed.
 
 ### Free Courses & Audio
 
