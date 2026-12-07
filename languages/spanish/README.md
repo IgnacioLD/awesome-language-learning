@@ -27,3 +27,4 @@ Resources for learning Spanish, organized by skill.
 ## Practice & Immersion
 
 - [Guía Extranjeros DELE Practice Exams](https://guiaextranjeros.es/en/simulacro-dele/) - Free DELE A1 to B2 mock exams with synthetic-voice audio and the official timing. The full exams require confirming an email address.
+- [RateMySpanish](https://ratemyspanish.com/) - Daily Spanish translation exercise where an AI tutor scores how natural each answer sounds from 1 to 10 and explains the corrections. The daily challenge is free with no sign-up, with an optional paid pass.
