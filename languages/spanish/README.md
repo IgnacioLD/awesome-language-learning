@@ -24,6 +24,10 @@ Resources for learning Spanish, organized by skill.
 - [Diccionario de la lengua espanola (RAE)](https://dle.rae.es/) - The official dictionary of the Spanish language, from the Real Academia.
 - [Vozelu](https://vozelu.com/) - Free Spanish vocabulary practice where you type the missing word in sentences, with spaced repetition.
 
+## Reading & Writing
+
+- [Reading in Spanish](https://readinginspanish.com/) - Free graded texts from A1 to B2 with tap-to-translate words, English versions and comprehension questions, plus 65 public-domain books in EPUB and PDF. No sign-up.
+
 ## Practice & Immersion
 
 - [Guía Extranjeros DELE Practice Exams](https://guiaextranjeros.es/en/simulacro-dele/) - Free DELE A1 to B2 mock exams with synthetic-voice audio and the official timing. The full exams require confirming an email address.
