@@ -62,6 +62,7 @@
 - [PolyChat](https://www.polychatapp.com/) - Courses from A1 to C2 in 17 languages with custom lessons, games and an AI chat tutor, on iOS, Android and the web. Free lessons without an energy system, with ads and a paid Plus subscription.
 - [Melingva](https://melingva.com/) - Vocabulary app for English, French, Spanish and German where you type the missing word in real-life sentences, reviewed with spaced repetition. On the web, iOS and Android. Free with a daily limit on new words, paid Member plan.
 - [typereader](https://typereader.org/) - Reader for learning French, English, Spanish, German or Russian with more than 2,500 classic books graded from A1 to C2, over 1,400 of them with audiobooks that highlight each word as it is read. Tap a word to translate it, then review it or export it to Anki. Free, on the web and Android.
+- [Lexpad](https://lexpad.app/) - Vocabulary notebook for the words you meet yourself, in 81 languages and any language pair. Save a word with its sentence from web pages, YouTube and Netflix subtitles (browser extension), your own video files in its player with two or three subtitles, podcast transcripts or a Kindle, and AI writes the card. Reviews follow Leitner boxes or an FSRS schedule. Web, iOS, Android, Mac and Windows. Free plan, paid Pro plan.
 
 ### Free Courses & Audio
 
