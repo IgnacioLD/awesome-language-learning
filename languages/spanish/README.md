@@ -27,3 +27,4 @@ Resources for learning Spanish, organized by skill.
 ## Practice & Immersion
 
 - [Guía Extranjeros DELE Practice Exams](https://guiaextranjeros.es/en/simulacro-dele/) - Free DELE A1 to B2 mock exams with synthetic-voice audio and the official timing. The full exams require confirming an email address.
+- [Iris Spanish](https://irisidiomas.com/spanish/) - Free YouTube series for English speakers with the Spanish of specific jobs, such as nurse, clinic front desk and teacher, practiced out loud in guided passes with translations.
