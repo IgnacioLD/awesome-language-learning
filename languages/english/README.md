@@ -27,6 +27,7 @@ Resources for learning English, organized by skill and CEFR level.
 
 ### A2-B1 (Elementary to Intermediate)
 - [Grammarly Blog](https://www.grammarly.com/blog/) - Tips and explanations on English grammar rules.
+- [Gramaro](https://gramaro.io/) - English grammar lessons from beginner to advanced, each with a short rule, examples and exercises, with spaced repetition of mistakes. On the web, iOS and Android. Free exercises, paid Premium.
 
 ### B2-C2 (Upper Intermediate to Advanced)
 - [Cambridge Dictionary Grammar](https://dictionary.cambridge.org/grammar/british-grammar/) - Advanced grammar explanations.
