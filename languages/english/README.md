@@ -82,3 +82,4 @@ Resources for learning English, organized by skill and CEFR level.
 - [Tandem](https://www.tandem.net/) - Find people from all over the world, make friends and practice your languages for free.
 - [HelloTalk](https://www.hellotalk.com/) - Practice English with native speakers via chat.
 - [Practice Shadowing](https://practiceshadowing.com/) - Web app for English shadowing: the player pauses after each sentence and waits until you finish repeating it. Works with sample clips, your own audio, podcasts and YouTube.
+- [SpeakingCourse](https://getspeakingcourse.com/) - Audio speaking course for intermediate and advanced learners: you hear a question, answer it out loud, then hear a model answer. iOS and Android. First lesson free, paid subscription.
