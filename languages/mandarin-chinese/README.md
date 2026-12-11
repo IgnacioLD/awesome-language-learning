@@ -17,6 +17,7 @@ Resources for learning Mandarin Chinese, organized by skill.
 ## Reading
 
 - [Mandarin Bean](https://mandarinbean.com/) - Free graded reading passages with audio, sorted by HSK level.
+- [HSK Read](https://hskread.com/) - Short graded stories and articles written for each HSK level, with optional pinyin and comprehension questions; audio and word lookup need a free account.
 
 ## Vocabulary & Dictionaries
 
