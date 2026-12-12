@@ -22,6 +22,10 @@ Resources for learning Korean, organized by skill.
 
 - [Naver Dictionary](https://dict.naver.com/) - The standard Korean-English dictionary, with example sentences and native audio.
 
+## Reading & Writing
+
+- [MyDramaDB](https://mydramadb.com/ko/articles) - Read Korean drama news and reviews, then use the language menu to compare available English editions.
+
 ## Guides & Tips
 
 - [90 Day Korean](https://www.90daykorean.com/) - Guides and articles for learning Korean efficiently, from Hangul to conversation.
