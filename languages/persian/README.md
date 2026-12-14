@@ -14,7 +14,7 @@ Resources for learning Persian, organized by skill.
 
 ## Pronunciation
 
-- [Finglish Persian text to speech](https://learnfinglish.com/tools/persian-audio) - Type Persian script, Finglish or English and hear it read by native Persian voices, with MP3 download. Free with a daily limit.
+- [Finglish Persian text to speech](https://learnfinglish.com/tools/persian-audio) - Type Persian script, Finglish or English and hear it read in Persian by one of 8 voices, with MP3 download. Free with a daily limit.
 
 ## Reading & Writing
 
