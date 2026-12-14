@@ -37,6 +37,7 @@
 - [Duolingo](https://www.duolingo.com/) - The most popular platform for language learning. Start learning a new language for free in an engaging, gamified way.
 - [Anki](https://apps.ankiweb.net/) - Free spaced-repetition flashcard app, with shared decks for almost any language.
 - [Forvo](https://forvo.com/) - Pronunciation dictionary with words recorded by native speakers.
+- [Word Ladder Game](https://getwordladder.com/) - Free daily word ladder and word chain vocabulary puzzles with a 5-language solver (EN, ES, DE, FR, PT) and printable worksheets.
 - [Clozemaster](https://www.clozemaster.com/) - Learn vocabulary in context by filling in the missing word in thousands of sentences.
 - [Language Reactor](https://www.languagereactor.com/) - Browser extension that adds dual subtitles and a pop-up dictionary to Netflix and YouTube.
 - [HiNative](https://hinative.com/) - Ask native speakers quick questions about how their language is really used.
