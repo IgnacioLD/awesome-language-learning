@@ -17,6 +17,7 @@ Resources for learning Spanish, organized by skill.
 - [StudySpanish](https://studyspanish.com/) - Structured grammar lessons with audio and quizzes.
 - [Conjuguemos](https://conjuguemos.com/) - Verb conjugation drills and vocabulary games.
 - [Guía Extranjeros Verb Trainer](https://guiaextranjeros.es/en/entrenador-verbos/) - Free conjugation trainer with 956 verbs and 16 tenses in everyday sentences, no sign-up.
+- [Espanido](https://espanido.com/) - Spanish grammar topics from beginner to advanced, each with an explanation, examples and exercises, plus verb conjugation practice. On the web, iOS and Android. Free practice, paid Premium.
 
 ## Vocabulary & Dictionaries
 
@@ -24,6 +25,11 @@ Resources for learning Spanish, organized by skill.
 - [Diccionario de la lengua espanola (RAE)](https://dle.rae.es/) - The official dictionary of the Spanish language, from the Real Academia.
 - [Vozelu](https://vozelu.com/) - Free Spanish vocabulary practice where you type the missing word in sentences, with spaced repetition.
 
+## Reading & Writing
+
+- [Reading in Spanish](https://readinginspanish.com/) - Free graded texts from A1 to B2 with tap-to-translate words, English versions and comprehension questions, plus 65 public-domain books in EPUB and PDF. No sign-up.
+
 ## Practice & Immersion
 
 - [Guía Extranjeros DELE Practice Exams](https://guiaextranjeros.es/en/simulacro-dele/) - Free DELE A1 to B2 mock exams with synthetic-voice audio and the official timing. The full exams require confirming an email address.
+- [RateMySpanish](https://ratemyspanish.com/) - Daily Spanish translation exercise where an AI tutor rates how natural each answer sounds from 1 to 10 and corrects it. The daily challenge is free with no account; a paid pass adds grammar courses and extra rounds.
