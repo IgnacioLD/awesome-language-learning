@@ -21,6 +21,7 @@ Resources for learning Japanese, organized by skill.
 ## Reading
 
 - [NHK News Web Easy](https://www3.nhk.or.jp/news/easy/) - Daily news articles rewritten in simple Japanese, with furigana and audio.
+- [Bakemoji](https://bakemoji.app/) - iPhone and Android reading app that replaces some words of an EPUB, FB2 or TXT book in English, Russian, Spanish, French, German, Portuguese or Korean with Japanese at the JLPT levels you choose, with furigana, word cards with stroke order and audio, and a short quiz after each chapter. Free with a daily allowance of in-app "ink" per chapter; a Plus subscription removes the limit and ads.
 
 ## Vocabulary & Kanji
 
