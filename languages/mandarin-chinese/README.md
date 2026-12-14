@@ -17,9 +17,10 @@ Resources for learning Mandarin Chinese, organized by skill.
 ## Reading
 
 - [Mandarin Bean](https://mandarinbean.com/) - Free graded reading passages with audio, sorted by HSK level.
-- [HSK Read](https://hskread.com/) - Short graded stories and articles written for each HSK level, with optional pinyin and comprehension questions; audio and word lookup need a free account.
+- [HSK Read](https://hskread.com/) - Short graded stories and articles written for each HSK level, with optional pinyin, translations, audio and comprehension questions. Free to read 5 articles a day, paid Pro.
 
 ## Vocabulary & Dictionaries
 
 - [Pleco](https://www.pleco.com/) - Chinese-English dictionary app with flashcards, handwriting input and camera-based character lookup.
 - [Hanzilla](https://hanzilla.app/) - Free iOS app for practising handwriting of vocabulary from HSK and common textbooks, with web stroke-order pages for individual characters.
+- [HSK Prep](https://hsk3prep.com/) - HSK 3.0 word lists for levels 1-9 with pinyin and English, free CSV, Excel and Anki downloads, flashcards and mock tests. HSK 1-2 and one full HSK 3 practice paper are free; the other levels need a one-time paid pass.
