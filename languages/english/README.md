@@ -19,6 +19,7 @@ Resources for learning English, organized by skill and CEFR level.
 - [Anki](https://apps.ankiweb.net/) - Use spaced repetition with advanced English vocabulary decks.
 - [Lexkite](https://lexkite.com/en/) - Free English vocabulary app with spaced-repetition flashcards, word meanings in 15 languages and a level test.
 - [IDEA.org dictionary](https://www.idea.org/) - Free English dictionary that groups related words by each sense of a word, with AI-written definitions. Some pages may show ads.
+- [EnglishReference](https://englishreference.com/) - Free English dictionary and reference site for EFL learners and teachers with CEFR A1-C2 levels, collocations, common pitfalls, idioms, grammar guides and L1 guides for Spanish, French and Portuguese speakers. Free on the web with ads.
 
 ## Grammar
 
@@ -51,6 +52,7 @@ Resources for learning English, organized by skill and CEFR level.
 - [Mimora](https://github.com/vikonix/Mimora) - Free, open-source desktop trainer that speaks a phrase, records your repeat and grades it, fully offline. Windows, macOS and Linux.
 - [OpenPronounce](https://github.com/OpenPronounce/OpenPronounce) - Open-source pronunciation scoring engine you can self-host, with a browser demo that points out mispronounced words. Aimed mainly at developers.
 - [Speakometer](https://www.speakometer.net/) - App for practising British and American pronunciation with automated feedback and minimal pairs. Free with ads and in-app purchases; iOS and Android.
+- [Accent Test](https://accent-test.com/) - Browser-based English pronunciation test: read a short passage aloud and AI gives a 0-100 score, word-by-word feedback and similarity estimates across 14 accent groups. The test and report are free, with Google or email sign-in to open the report; an optional 28-day practice program is paid.
 
 ## Listening
 
