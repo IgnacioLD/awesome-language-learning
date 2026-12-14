@@ -62,6 +62,15 @@
 - [PolyChat](https://www.polychatapp.com/) - Courses from A1 to C2 in 17 languages with custom lessons, games and an AI chat tutor, on iOS, Android and the web. Free lessons without an energy system, with ads and a paid Plus subscription.
 - [Melingva](https://melingva.com/) - Vocabulary app for English, French, Spanish and German where you type the missing word in real-life sentences, reviewed with spaced repetition. On the web, iOS and Android. Free with a daily limit on new words, paid Member plan.
 - [typereader](https://typereader.org/) - Reader for learning French, English, Spanish, German or Russian with more than 2,500 classic books graded from A1 to C2, over 1,400 of them with audiobooks that highlight each word as it is read. Tap a word to translate it, then review it or export it to Anki. Free, on the web and Android.
+- [KioskNews](https://kiosknews.app/) - Free newsstand with headlines from newspapers in 41 countries, each in the language it publishes in, linked to the original article. No account needed.
+- [10000words.io](https://10000words.io/) - Vocabulary trainer for the 10,000 most common words in German, French, Spanish, English and Swedish, practised between any two of them, with verb drills, sentence games, listening practice and short stories from A1 to C2. Free.
+- [Studiling](https://studiling.com/) - Grammar guides from A1 to C2 for German, English, Spanish, French, Italian, Georgian, Polish, Portuguese, Turkish and Ukrainian, explained in any of those 10 languages, with tables, examples, common mistakes and exercises. Free, no account needed.
+- [Lexpad](https://lexpad.app/) - Vocabulary notebook for words you meet yourself, in 81 languages and any language pair. Save a word with its sentence from web pages, YouTube and Netflix subtitles (browser extension), your own video files, podcasts or Kindle lookups, and AI writes the card. Reviews use Leitner boxes or an FSRS schedule. Web, iOS, Android, Mac and Windows. Free plan, paid Pro plan.
+- [Lingo Arena](https://lingo-arena.com/) - AI practice app for English and French (CEFR A1-C2) and Japanese (JLPT N5-N1), with vocabulary and grammar questions matched to your level, explanations and AI conversation that corrects your messages. Web, iOS and Android (APK). Limited free plan, paid Pro.
+- [VocaDeck](https://vocadeck.fulinlabs.com/) - Web flashcards for your own vocabulary: paste a list or CSV, or let AI pull words from a screenshot or pasted text, then review with spaced repetition. Free, no account; decks stay in the browser on that device.
+- [Hibota](https://hibota.com/) - Browser extension that shows two subtitles at once on Netflix, YouTube and the streaming sites of TV broadcasters in many countries, with word lookups and Anki export. Free without limit where the site already has both subtitles; AI translation for missing languages and word lookups have a daily free allowance, unlimited with a paid plan. Chrome, Edge, Firefox (also on Android) and Safari (Mac, iPhone, iPad).
+- [Shumok](https://shumok.app/) - Web reader for learning German, French, Spanish, Italian or English with stories graded from A1 to C2 and read aloud with each word highlighted. Click a word to see its meaning in that sentence and its dictionary form, then save it or export it to Anki. Paid subscription or one-time lifetime purchase.
+- [ShadowSub](https://shadowsub.com/) - Web app and Chrome extension that plays a YouTube video, podcast or your own file one line at a time for shadowing and dictation, with dual subtitles on YouTube and Anki export. Free without an account, with limits on long videos and your own files.
 
 ### Free Courses & Audio
 
@@ -134,6 +143,7 @@ Once you have the habits, pick your language below and dive into the resources f
 Each language has its own folder with resources organized by skill and CEFR level.
 
 - [Arabic](languages/arabic/)
+- [Bulgarian](languages/bulgarian/)
 - [Dutch](languages/dutch/)
 - [English](languages/english/)
 - [Esperanto](languages/esperanto/)
@@ -145,6 +155,7 @@ Each language has its own folder with resources organized by skill and CEFR leve
 - [Japanese](languages/japanese/)
 - [Korean](languages/korean/)
 - [Mandarin Chinese](languages/mandarin-chinese/)
+- [Na'vi](languages/navi/)
 - [Persian](languages/persian/)
 - [Portuguese](languages/portuguese/)
 - [Russian](languages/russian/)
