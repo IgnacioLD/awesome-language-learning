@@ -143,6 +143,7 @@ Once you have the habits, pick your language below and dive into the resources f
 
 Each language has its own folder with resources organized by skill and CEFR level.
 
+- [Ancient Greek](languages/ancient-greek/)
 - [Arabic](languages/arabic/)
 - [Bulgarian](languages/bulgarian/)
 - [Dutch](languages/dutch/)
