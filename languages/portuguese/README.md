@@ -12,7 +12,7 @@ Resources for learning Portuguese, organized by skill.
 
 ## Grammar
 
-- [Falatastic](https://falatastic.com/portuguese-verb-conjugator/) - Free Brazilian Portuguese verb conjugator with 8 tenses including the subjunctive, example sentences and a practice mode.
+- [Falatastic](https://falatastic.com/portuguese-verb-conjugator/) - Free Brazilian Portuguese verb conjugator with 8 tenses including the subjunctive, example sentences with text-to-speech audio and a practice mode.
 
 ## Listening
 
