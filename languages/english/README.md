@@ -19,6 +19,7 @@ Resources for learning English, organized by skill and CEFR level.
 - [Anki](https://apps.ankiweb.net/) - Use spaced repetition with advanced English vocabulary decks.
 - [Lexkite](https://lexkite.com/en/) - Free English vocabulary app with spaced-repetition flashcards, word meanings in 15 languages and a level test.
 - [IDEA.org dictionary](https://www.idea.org/) - Free English dictionary that groups related words by each sense of a word, with AI-written definitions. Some pages may show ads.
+- [Word Atlas / Ciguang](https://api.billswise.cn/app/en/) - 7,298 illustrated IELTS & academic English words with UK/US audio, interactive word-family map, and FSRS-6 spaced repetition (free open-source web app on GitHub + native iOS app in EN/JA/KO/zh-Hant/zh-Hans).
 
 ## Grammar
 
