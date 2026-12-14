@@ -19,6 +19,7 @@ Resources for learning English, organized by skill and CEFR level.
 - [Anki](https://apps.ankiweb.net/) - Use spaced repetition with advanced English vocabulary decks.
 - [Lexkite](https://lexkite.com/en/) - Free English vocabulary app with spaced-repetition flashcards, word meanings in 15 languages and a level test.
 - [IDEA.org dictionary](https://www.idea.org/) - Free English dictionary that groups related words by each sense of a word, with AI-written definitions. Some pages may show ads.
+- [EnglishReference](https://englishreference.com/) - Free English dictionary and reference site for EFL learners and teachers with CEFR A1-C2 levels, collocations, common pitfalls, idioms, grammar guides and L1 guides for Spanish, French and Portuguese speakers. Free on the web with ads.
 
 ## Grammar
 
@@ -27,6 +28,7 @@ Resources for learning English, organized by skill and CEFR level.
 
 ### A2-B1 (Elementary to Intermediate)
 - [Grammarly Blog](https://www.grammarly.com/blog/) - Tips and explanations on English grammar rules.
+- [Gramaro](https://gramaro.io/) - English grammar exercises on 60+ topics from beginner to advanced, with spaced review of each rule. On the web, iOS and Android. Free exercises, paid Premium.
 
 ### B2-C2 (Upper Intermediate to Advanced)
 - [Cambridge Dictionary Grammar](https://dictionary.cambridge.org/grammar/british-grammar/) - Advanced grammar explanations.
@@ -51,6 +53,7 @@ Resources for learning English, organized by skill and CEFR level.
 - [Mimora](https://github.com/vikonix/Mimora) - Free, open-source desktop trainer that speaks a phrase, records your repeat and grades it, fully offline. Windows, macOS and Linux.
 - [OpenPronounce](https://github.com/OpenPronounce/OpenPronounce) - Open-source pronunciation scoring engine you can self-host, with a browser demo that points out mispronounced words. Aimed mainly at developers.
 - [Speakometer](https://www.speakometer.net/) - App for practising British and American pronunciation with automated feedback and minimal pairs. Free with ads and in-app purchases; iOS and Android.
+- [Accent Test](https://accent-test.com/) - Browser-based English pronunciation test: read a short passage aloud and AI gives a 0-100 score, word-by-word feedback and similarity estimates across 14 accent groups. The test and report are free, with Google or email sign-in to open the report; an optional 28-day practice program is paid.
 
 ## Listening
 
@@ -60,6 +63,8 @@ Resources for learning English, organized by skill and CEFR level.
 ### A2-B1 (Elementary to Intermediate)
 - [ESL Cyber Listening Lab](https://www.esl-lab.com/) - Listening quizzes for various topics.
 - [Mipha](https://mipha.ai/) - Web app for learning English with handpicked videos, with subtitles you can tap to replay from any word, slower playback, translations and explanations. Free plan, paid Pro for unlimited full explanations, practice and scheduled reviews.
+- [English Rove](https://englishrove.com/listening/) - Free English listening exercises for CEFR A1-B2 with adjustable playback speed, optional transcripts and answer explanations, no account needed.
+- [Slow English FM](https://slowenglish.fm/) - Free live radio in slow English with world news, stories and conversations, AI-written and AI-voiced, with a transcript that highlights each word as it is spoken.
 
 ### B2-C2 (Upper Intermediate to Advanced)
 - [TED Talks](https://www.ted.com/) - Watch and listen to presentations on a wide range of topics. Use subtitles for support.
