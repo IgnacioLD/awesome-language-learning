@@ -51,6 +51,7 @@ Resources for learning English, organized by skill and CEFR level.
 - [Mimora](https://github.com/vikonix/Mimora) - Free, open-source desktop trainer that speaks a phrase, records your repeat and grades it, fully offline. Windows, macOS and Linux.
 - [OpenPronounce](https://github.com/OpenPronounce/OpenPronounce) - Open-source pronunciation scoring engine you can self-host, with a browser demo that points out mispronounced words. Aimed mainly at developers.
 - [Speakometer](https://www.speakometer.net/) - App for practising British and American pronunciation with automated feedback and minimal pairs. Free with ads and in-app purchases; iOS and Android.
+- [Accent Test](https://accent-test.com/) - Browser-based English pronunciation test: read a short passage aloud and AI gives a 0-100 score, word-by-word feedback and similarity estimates across 14 accent groups. The test and report are free, with Google or email sign-in to open the report; an optional 28-day practice program is paid.
 
 ## Listening
 
