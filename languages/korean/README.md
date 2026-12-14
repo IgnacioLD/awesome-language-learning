@@ -21,6 +21,7 @@ Resources for learning Korean, organized by skill.
 ## Vocabulary & Dictionaries
 
 - [Naver Dictionary](https://dict.naver.com/) - The standard Korean-English dictionary, with example sentences and native audio.
+- [Better Korean Dictionary](https://openmeasurestudio.com/bkd/) - Free, ad-supported iOS and Android dictionary that works offline, with Hanja word families and comparisons of similar words.
 
 ## Guides & Tips
 
