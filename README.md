@@ -80,6 +80,7 @@
 - [Luca Lampariello](https://www.lucalampariello.com/) - A blog and book on how to learn languages from a polyglot and mentor.
 - [Fluent in 3 Months](https://www.fluentin3months.com/) - Blog by Benny Lewis, a polyglot who shares his language learning experiences.
 - [Actual Fluency](https://actualfluency.com/) - Podcast in which Kris Broholm interviews polyglots and experts about how they learn.
+- [One page in another language](https://conspecto.org/blog/languages) - A short Italian story shows how to keep two useful phrases and retell a scene, with a printable reading journal for any language.
 
 ### Communities
 
