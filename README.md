@@ -72,6 +72,7 @@
 - [Shumok](https://shumok.app/) - Web reader for learning German, French, Spanish, Italian or English with stories graded from A1 to C2 and read aloud with each word highlighted. Click a word to see its meaning in that sentence and its dictionary form, then save it or export it to Anki. Paid subscription or one-time lifetime purchase.
 - [ShadowSub](https://shadowsub.com/) - Web app and Chrome extension that plays a YouTube video, podcast or your own file one line at a time for shadowing and dictation, with dual subtitles on YouTube and Anki export. Free without an account, with limits on long videos and your own files.
 - [YTVT](https://ytvt.app/) - Chrome and Edge extension that adds real-time AI dubbing and bilingual subtitles to videos and livestreams playing in a browser tab. 15 free minutes, then paid plans.
+- [Language Shadowing](https://nasimimamedov.com/lab/shadowing) - Web tool for shadowing and dictation practice with YouTube videos across 25 European languages, with automatic pauses between sentences, pitch-preserving speed control, local voice recording and curated tracks for English, IELTS, German and Spanish. Free, no account needed.
 
 ### Free Courses & Audio
 
