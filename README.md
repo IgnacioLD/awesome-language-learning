@@ -148,6 +148,7 @@ Each language has its own folder with resources organized by skill and CEFR leve
 - [Dutch](languages/dutch/)
 - [English](languages/english/)
 - [Esperanto](languages/esperanto/)
+- [Finnish](languages/finnish/)
 - [French](languages/french/)
 - [Georgian](languages/georgian/)
 - [German](languages/german/)
