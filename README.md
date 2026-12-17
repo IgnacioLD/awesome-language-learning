@@ -73,7 +73,9 @@
 - [ShadowSub](https://shadowsub.com/) - Web app and Chrome extension that plays a YouTube video, podcast or your own file one line at a time for shadowing and dictation, with dual subtitles on YouTube and Anki export. Free without an account, with limits on long videos and your own files.
 - [YTVT](https://ytvt.app/) - Chrome and Edge extension that adds real-time AI dubbing and bilingual subtitles to videos and livestreams playing in a browser tab. 15 free minutes, then paid plans.
 
-### Free Courses & Audio
+- [GhostTalk](https://www.ghosttalk.me/practice-english-with-strangers) - Free text-only chat with strangers for language practice in English, Spanish, Portuguese and French. No sign-up or camera; interest matching and private link rooms. Web, 18+.
+
+###  Free Courses & Audio
 
 - [Language Transfer](https://www.languagetransfer.org/) - Free audio courses that teach you to think in the language instead of memorizing rules.
 - [FSI Language Courses](https://www.fsi-language-courses.org/) - Public domain courses originally developed for US diplomats, covering more than 40 languages.
