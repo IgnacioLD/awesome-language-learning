@@ -27,6 +27,7 @@ Resources for learning Japanese, organized by skill.
 ## Vocabulary & Kanji
 
 - [WaniKani](https://www.wanikani.com/) - Spaced-repetition system for learning kanji and vocabulary through mnemonics.
+- [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) - Daily 5-tin kanji reading quiz and 85-term label decoder for real Japanese tea packaging terms (prefectures, cultivars, harvest flushes, steaming levels, and Reiwa era dates), paired with a free open-source 91-card Anki deck. Free, no account required.
 
 ## Vocabulary & Dictionaries
 
