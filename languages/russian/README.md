@@ -16,7 +16,7 @@ Resources for learning Russian, organized by skill.
 
 ## Pronunciation
 
-- [Privet, Mary](https://www.privetmary.app/) - iPhone app for practicing spoken everyday Russian phrases on picture cards, written in English letters with the stressed syllable marked and a pronunciation score after each attempt; Unit 1 is free, Pro is a subscription.
+- [Privet, Mary](https://www.privetmary.app/) - iPhone app for saying everyday Russian phrases out loud. Each phrase is a picture card with a Russian voice, an English-letter respelling with the stressed syllable marked and a pronunciation score after each try. Unit 1 is free; Pro is a monthly or yearly subscription.
 
 ## Listening
 
