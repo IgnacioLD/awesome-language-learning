@@ -76,6 +76,7 @@ Resources for learning English, organized by skill and CEFR level.
 
 ### A2-B1 (Elementary to Intermediate)
 - [British Council Writing Skills](https://learnenglish.britishcouncil.org/skills/writing) - Improve writing through exercises and samples.
+- [NewGen Books](https://books.dev/) - Free online library of classic novels and non-fiction in the original English and in simplified editions from B1 to C1, each with a measured CEFR level. Tap a word to see its meaning, listen with the text highlighted, and save words to flashcards.
 
 ### B2-C2 (Upper Intermediate to Advanced)
 - [Read Theory](https://readtheory.org/) - Reading comprehension exercises for advanced learners.
