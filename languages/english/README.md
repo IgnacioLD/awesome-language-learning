@@ -88,3 +88,4 @@ Resources for learning English, organized by skill and CEFR level.
 - [HelloTalk](https://www.hellotalk.com/) - Practice English with native speakers via chat.
 - [Practice Shadowing](https://practiceshadowing.com/) - Web app for English shadowing: the player pauses after each sentence and waits until you finish repeating it. Works with sample clips, your own audio, podcasts and YouTube.
 - [SpeakingCourse](https://getspeakingcourse.com/) - Audio speaking course for intermediate and advanced learners: you hear a question, answer it out loud, then hear a model answer. iOS and Android. First lesson free, paid subscription.
+- [Alopo](https://tryalopo.com/) - Adults can practise speaking English with an AI conversation partner and get optional corrections. Free on Apple silicon Macs with macOS 15 or later. No account required.
