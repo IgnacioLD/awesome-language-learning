@@ -72,7 +72,7 @@
 - [Shumok](https://shumok.app/) - Web reader for learning German, French, Spanish, Italian or English with stories graded from A1 to C2 and read aloud with each word highlighted. Click a word to see its meaning in that sentence and its dictionary form, then save it or export it to Anki. Paid subscription or one-time lifetime purchase.
 - [ShadowSub](https://shadowsub.com/) - Web app and Chrome extension that plays a YouTube video, podcast or your own file one line at a time for shadowing and dictation, with dual subtitles on YouTube and Anki export. Free without an account, with limits on long videos and your own files.
 - [YTVT](https://ytvt.app/) - Chrome and Edge extension that adds real-time AI dubbing and bilingual subtitles to videos and livestreams playing in a browser tab. 15 free minutes, then paid plans.
-- [Earworm](https://github.com/kasiablaszczyk114-afk/earworm) - Free, open-source skill for Claude Code that turns a YouTube video into a transcript with translation, a vocabulary list of words you don't know yet, practice games and an Anki import file.
+- [Earworm](https://github.com/kasiablaszczyk114-afk/earworm) - Claude Code skill that turns the first 10 minutes of a YouTube video into lessons with corrected captions, a translation of every sentence, a vocabulary list chosen by level, practice games and an Anki deck. Mac or Linux. Free under CC BY-NC 4.0, but Claude Code needs a paid Claude plan.
 
 ### Free Courses & Audio
 
