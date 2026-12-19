@@ -72,6 +72,7 @@
 - [Shumok](https://shumok.app/) - Web reader for learning German, French, Spanish, Italian or English with stories graded from A1 to C2 and read aloud with each word highlighted. Click a word to see its meaning in that sentence and its dictionary form, then save it or export it to Anki. Paid subscription or one-time lifetime purchase.
 - [ShadowSub](https://shadowsub.com/) - Web app and Chrome extension that plays a YouTube video, podcast or your own file one line at a time for shadowing and dictation, with dual subtitles on YouTube and Anki export. Free without an account, with limits on long videos and your own files.
 - [YTVT](https://ytvt.app/) - Chrome and Edge extension that adds real-time AI dubbing and bilingual subtitles to videos and livestreams playing in a browser tab. 15 free minutes, then paid plans.
+- [BrewPage Flashcards](https://brewpage.app/templates/flashcard-deck) - Web page template for a vocabulary deck with show-the-answer cards and Leitner-box spaced repetition, with progress saved for each learner's browser. Comes with a 12-word Spanish sample; replace the words, publish a copy and share its link. Free, no account needed; you set how long the copy stays online.
 
 ### Free Courses & Audio
 
