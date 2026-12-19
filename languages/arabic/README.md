@@ -7,8 +7,8 @@ Resources for learning Arabic, organized by skill.
 ## Courses
 
 - [Madinah Arabic](https://www.madinaharabic.com/) - Free course for Modern Standard Arabic, from the alphabet to full sentence structure, with audio.
-- [Tfaddalu](https://tfaddalu.com/) - Palestinian Arabic course for iPhone and Android, with audio and both Arabic script and Latin letters. First lesson free, then a subscription. The dictionary on the website is free with no account.
-- [Bel Masri](https://belmasri.com/) - Egyptian Arabic course for iPhone and Android, based on Cairo speech, with audio on every word. Free to try, then a paid plan. The grammar pages on the website are free.
+- [Tfaddalu](https://tfaddalu.com/) - Palestinian Arabic course for iPhone and Android, levels A1 and A2, with audio and both Arabic script and Latin letters. First lesson free, then a subscription. The dictionary on the website is free.
+- [Bel Masri](https://belmasri.com/) - Egyptian Arabic course for iPhone and Android based on Cairo speech, with audio on every word. Free to try, then a subscription. The grammar pages on the website are free.
 
 ## Listening
 
