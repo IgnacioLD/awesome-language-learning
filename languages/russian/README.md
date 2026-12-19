@@ -14,6 +14,10 @@ Resources for learning Russian, organized by skill.
 
 - [Russian for Free](https://www.russianforfree.com/) - Grammar lessons, vocabulary with audio and short readings, all free.
 
+## Pronunciation
+
+- [Privet, Mary](https://www.privetmary.app/) - iPhone app for saying everyday Russian phrases out loud. Each phrase is a picture card with a Russian voice, an English-letter respelling with the stressed syllable marked and a pronunciation score after each try. Unit 1 is free; Pro is a monthly or yearly subscription.
+
 ## Listening
 
 - [Real Russian Club](https://realrussianclub.com/) - YouTube lessons and a podcast about the Russian language and culture.
