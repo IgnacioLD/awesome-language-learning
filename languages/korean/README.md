@@ -24,6 +24,10 @@ Resources for learning Korean, organized by skill.
 - [Better Korean Dictionary](https://openmeasurestudio.com/bkd/) - Free, ad-supported iOS and Android dictionary that works offline, with Hanja word families and comparisons of similar words.
 - [Lightning TOPIK](https://lightning-topik.com/) - iOS and Android vocabulary app for TOPIK levels 1 to 6 with 10,498 words, each with an animation, example sentence and audio, reviewed with spaced repetition. Works offline. Free with five new words a day on iOS and free with ads on Android; a one-time purchase removes the limit or the ads.
 
+## Practice & Immersion
+
+- [MalmunClick](https://henry88587113-tech.github.io/korean-click-flow/) - Korean learning site with digital textbooks, typing, sentence-ordering, listening and vocabulary games, a 466-question maze escape room, and an AI avatar tutor that corrects grammar and pronunciation in voice or text chat. Five game rounds and five AI tutor turns are free without an account; a free account adds the main games and some topics, and the full set of games, unlimited AI tutoring and live Zoom classes are paid.
+
 ## Guides & Tips
 
 - [90 Day Korean](https://www.90daykorean.com/) - Guides and articles for learning Korean efficiently, from Hangul to conversation.
