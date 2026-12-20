@@ -9,6 +9,7 @@ Resources for learning Mandarin Chinese, organized by skill.
 - [HSK Academy](https://hsk.academy/) - Vocabulary lists, grammar points and practice tests for every HSK level.
 - [Yoyo Chinese](https://www.yoyochinese.com/) - Structured video courses, from pinyin and characters to intermediate conversation.
 - [HelloChinese](https://www.hellochinese.cc/) - Gamified app for learning Mandarin, with handwriting and speaking practice.
+- [Hanlexon](https://hanlexon.com/) - HSK 3.0 practice with real questions from the official sample papers for HSK 1-6, answerable without an account, plus graded readings, a dictionary and flashcards.
 
 ## Grammar
 
