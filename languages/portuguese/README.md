@@ -18,6 +18,10 @@ Resources for learning Portuguese, organized by skill.
 
 - [Portuguese Lab](https://www.portugueselab.com/) - Podcast with dialogues, stories and grammar episodes for European Portuguese learners.
 
+## Practice & Immersion
+
+- [yoio](https://yoio.is-a.bot) - Brazilian open source Android chatbot built entirely with rules, no AI and no language model, for chatting in informal Brazilian Portuguese and slang.
+
 ## Guides & Tips
 
 - [Rio & Learn](https://rioandlearn.com/) - Free daily lessons about Brazilian Portuguese, from grammar to slang and culture.
