@@ -83,7 +83,9 @@
 - [TranscribeFile](https://transcribefile.com/) - Free web app that transcribes audio and video in 99 languages with Whisper running in the browser, so files are not uploaded and no account is needed. Exports text or SRT and VTT subtitles and can translate the speech into English.
 - [The Secret of Turtle Island](https://www.swirlylanguages.com/) - Illustrated mystery game in German, Spanish, French, Italian or Brazilian Portuguese where you question voiced townspeople by speaking (on-device speech recognition) or by building sentences from word tiles, with adjustable help. Runs in a desktop browser at 1024 x 600 or larger. Day 1 is free without an account; the full game is a one-time purchase per language. All five languages are in early access.
 
-### Free Courses & Audio
+- [GhostTalk](https://www.ghosttalk.me/practice-english-with-strangers) - Free text-only chat with strangers for language practice in English, Spanish, Portuguese and French. No sign-up or camera; interest matching and private link rooms. Web, 18+.
+
+###  Free Courses & Audio
 
 - [Language Transfer](https://www.languagetransfer.org/) - Free audio courses that teach you to think in the language instead of memorizing rules.
 - [FSI Language Courses](https://www.fsi-language-courses.org/) - Public domain courses originally developed for US diplomats, covering more than 40 languages.
