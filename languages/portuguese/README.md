@@ -21,3 +21,4 @@ Resources for learning Portuguese, organized by skill.
 ## Guides & Tips
 
 - [Rio & Learn](https://rioandlearn.com/) - Free daily lessons about Brazilian Portuguese, from grammar to slang and culture.
+- [LinguaRoute](https://linguaroute.com/) - Free list of European Portuguese courses in Portugal with start dates, levels and prices, including free PLA classes for adults who live there, plus guides to free study resources and the CIPLE exam.
