@@ -82,6 +82,7 @@
 - [Twinread](https://twinread.exotools.dev/) - Browser extension for Chrome, Edge and Firefox that shows a translation under each paragraph of a web page and a second subtitle line on YouTube, translated on your computer by default. Also opens PDF and EPUB files and saves words with their sentence. Free without an account, with 100 saved words; unlimited words and Anki export are paid.
 - [TranscribeFile](https://transcribefile.com/) - Free web app that transcribes audio and video in 99 languages with Whisper running in the browser, so files are not uploaded and no account is needed. Exports text or SRT and VTT subtitles and can translate the speech into English.
 - [The Secret of Turtle Island](https://www.swirlylanguages.com/) - Illustrated mystery game in German, Spanish, French, Italian or Brazilian Portuguese where you question voiced townspeople by speaking (on-device speech recognition) or by building sentences from word tiles, with adjustable help. Runs in a desktop browser at 1024 x 600 or larger. Day 1 is free without an account; the full game is a one-time purchase per language. All five languages are in early access.
+- [Panawe Subtitle Translator](https://panawe.com/en/tools/subtitle-translator) - Web tool that translates SRT or VTT subtitle files into 45+ languages and can output bilingual subtitles, with the original and the translation in each cue, for watching your own videos in two languages. Free without an account.
 
 ### Free Courses & Audio
 
