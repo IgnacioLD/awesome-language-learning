@@ -106,6 +106,7 @@
 - [Conversation Exchange](https://www.conversationexchange.com/) - Find partners for face-to-face, correspondence or chat language exchange.
 - [Penfolk](https://penfolk.app/) - Free pen pal and language exchange app on the web and iPhone, with Android in beta. Find people by country, language and interests, then write a slow letter or chat. Optional paid Supporter plan.
 - [TandemCafe](https://tandemcafe.com/) - Free language exchange website to find tandem partners nearby or online, and more than 4,000 language cafés and conversation groups worldwide. Available in 8 languages.
+
 ---
 
 ## Concepts
