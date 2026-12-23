@@ -17,6 +17,7 @@ Resources for learning Japanese, organized by skill.
 ## Listening
 
 - [Natural Japanese (NIJ)](https://www.youtube.com/@nijapanese) - Comprehensible input videos in slow, clear Japanese, sorted by level.
+- [Lingrove](https://lingrove-app.com/play?lang=en&course=ja&next=ja-first) - Listen to short Japanese questions and choose their meanings in English. The linked beginner exercise is free and requires no account.
 
 ## Reading
 
