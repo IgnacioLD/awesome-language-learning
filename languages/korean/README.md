@@ -27,6 +27,7 @@ Resources for learning Korean, organized by skill.
 - [Naver Dictionary](https://dict.naver.com/) - The standard Korean-English dictionary, with example sentences and native audio.
 - [Better Korean Dictionary](https://openmeasurestudio.com/bkd/) - Free, ad-supported iOS and Android dictionary that works offline, with Hanja word families and comparisons of similar words.
 - [Lightning TOPIK](https://lightning-topik.com/) - iOS and Android vocabulary app for TOPIK levels 1 to 6 with 10,498 words, each with an animation, example sentence and audio, reviewed with spaced repetition. Works offline. Free with five new words a day on iOS and free with ads on Android; a one-time purchase removes the limit or the ads.
+- [WordGarden](https://wordgardenapp.com/words/korean/) - Lists of 1,967 basic Korean words by topic, with romanization, English meanings and example sentences, free on the web and as a PDF. The iOS and Android app has 15,096 words in seven levels, each with an example sentence, reviewed with spaced repetition. Works offline without an account. Free with ads.
 
 ## Reading & Writing
 
