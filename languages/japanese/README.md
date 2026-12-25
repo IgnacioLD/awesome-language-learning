@@ -7,6 +7,7 @@ Resources for learning Japanese, organized by skill.
 ## Courses
 
 - [Marugoto](https://www.marugoto-online.jp/) - Free online courses from the Japan Foundation, based on real-life communication.
+- [Lingrove](https://lingrove-app.com/en/learn-japanese) - Browser course that starts from hiragana, with short lessons of listening, vocabulary and word-order exercises explained in English. The first lesson needs no account and further lessons are free with an account; paid plans add illustrated stories, review and AI conversation.
 
 ## Grammar
 
@@ -23,6 +24,7 @@ Resources for learning Japanese, organized by skill.
 - [NHK News Web Easy](https://www3.nhk.or.jp/news/easy/) - Daily news articles rewritten in simple Japanese, with furigana and audio.
 - [Bakemoji](https://bakemoji.app/) - iPhone and Android reading app that replaces some words of an EPUB, FB2 or TXT book in English, Russian, Spanish, French, German, Portuguese or Korean with Japanese at the JLPT levels you choose, with furigana, word cards with stroke order and audio, and a short quiz after each chapter. Free with a daily allowance of in-app "ink" per chapter; a Plus subscription removes the limit and ads.
 - [JLPT Read](https://jlptread.com/) - Graded Japanese reading stories for JLPT N5-N1 with optional furigana, AI-generated audio, tap-to-lookup vocabulary, translations, and kana/kanji stroke-order charts and worksheets. Free for 5 articles a day; Pro subscription for more.
+- [cv.cm Kana Quiz](https://cv.cm/en/kana-quiz/) - Free browser quiz for hiragana and katakana, including dakuten and contracted sounds, answered by typing romaji or picking one of four, with a retry round for missed kana.
 
 ## Vocabulary & Kanji
 
