@@ -14,6 +14,10 @@ Resources for learning Korean, organized by skill.
 - [How to Study Korean](https://www.howtostudykorean.com/) - Structured free lessons from Hangul to advanced grammar, with audio examples.
 - [GO! Billy Korean](https://gobillykorean.com/) - Clear grammar lessons from beginner to advanced, with a popular YouTube channel.
 
+## Pronunciation
+
+- [Korean Romanize](https://korean-romanize.pages.dev/home) - Free web form that converts Hangul to the official Revised Romanization of Korean and applies the sound-change rules, such as 신라 as silla and 같이 as gachi. No sign-up.
+
 ## Listening
 
 - [Tubelang](https://tubelang.com/) - Search a Korean expression and see it used by native speakers in subtitled YouTube clips.
