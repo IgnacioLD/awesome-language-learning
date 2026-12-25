@@ -13,6 +13,7 @@ Resources for learning English, organized by skill and CEFR level.
 ### A2-B1 (Elementary to Intermediate)
 - [Memrise](https://www.memrise.com/) - English vocabulary courses with mnemonics.
 - [Vocabulary.com](https://www.vocabulary.com/) - Expanding vocabulary through various English levels.
+- [Wavvy Words](https://words.rizeteknoloji.com.tr/) - Arrow-word crosswords for Android with clues in 31 languages and answers in English, 1,100 puzzles from A1 to C2, audio for every word and review puzzles for missed words on later days. Free with ads and a daily puzzle limit; a paid Premium plan removes both.
 
 ### B2-C2 (Upper Intermediate to Advanced)
 - [Cambridge English](https://www.cambridgeenglish.org/) - Official vocabulary lists for advanced levels.
@@ -76,6 +77,7 @@ Resources for learning English, organized by skill and CEFR level.
 
 ### A2-B1 (Elementary to Intermediate)
 - [British Council Writing Skills](https://learnenglish.britishcouncil.org/skills/writing) - Improve writing through exercises and samples.
+- [NewGen Books](https://books.dev/) - Free online library of public-domain classics and non-fiction in the original English, most also in simplified B1, B2 or C1 editions written by a language model, each with a CEFR level measured from its text. Tap a word to see its meaning, listen with the text highlighted, and save words to flashcards. No sign-up needed.
 
 ### B2-C2 (Upper Intermediate to Advanced)
 - [Read Theory](https://readtheory.org/) - Reading comprehension exercises for advanced learners.
@@ -88,3 +90,5 @@ Resources for learning English, organized by skill and CEFR level.
 - [HelloTalk](https://www.hellotalk.com/) - Practice English with native speakers via chat.
 - [Practice Shadowing](https://practiceshadowing.com/) - Web app for English shadowing: the player pauses after each sentence and waits until you finish repeating it. Works with sample clips, your own audio, podcasts and YouTube.
 - [SpeakingCourse](https://getspeakingcourse.com/) - Audio speaking course for intermediate and advanced learners: you hear a question, answer it out loud, then hear a model answer. iOS and Android. First lesson free, paid subscription.
+- [Spelling Bee Hive](https://www.spellingbeehive.com/) - Practice for school spelling bees: hear each word pronounced, type it and see at once if it is right, with the definition, part of speech, language of origin and an example sentence as clues. Nine levels from grade-school words to competition words, and missed words go to a review list. Web, iOS and Android. Free, no ads.
+- [YoungGo](https://younggo.kr/) - English learning site with 15 browser games such as typing, dictation, listening and fill-in-the-blank, textbooks with page-by-page audio for listen-and-repeat, a 340-question maze escape room, and an AI avatar tutor for spoken conversation. The AI tutor has five free turns; further AI tutoring, live Zoom classes and 1:1 lessons are paid.

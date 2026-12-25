@@ -24,6 +24,7 @@ Resources for learning Spanish, organized by skill.
 - [SpanishDict](https://www.spanishdict.com/) - Spanish-English dictionary with conjugations, example sentences and pronunciation.
 - [Diccionario de la lengua espanola (RAE)](https://dle.rae.es/) - The official dictionary of the Spanish language, from the Real Academia.
 - [Vozelu](https://vozelu.com/) - Free Spanish vocabulary practice where you type the missing word in sentences, with spaced repetition.
+- [Huerta](https://huertaapp.com/) - Spanish vocabulary and grammar course in the browser with typed answers and spaced repetition, from beginner to C1, in Spain or Latin American Spanish. Free during early access; an account is needed after the first lesson.
 
 ## Reading & Writing
 
