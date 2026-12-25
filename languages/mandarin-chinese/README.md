@@ -20,6 +20,10 @@ Resources for learning Mandarin Chinese, organized by skill.
 - [Mandarin Bean](https://mandarinbean.com/) - Free graded reading passages with audio, sorted by HSK level.
 - [HSK Read](https://hskread.com/) - Short graded stories and articles written for each HSK level, with optional pinyin, translations, audio and comprehension questions. Free to read 5 articles a day, paid Pro.
 
+## Listening
+
+- [Bilibili Transcript](https://silklinedata.com/tools/bilibili-transcript) - Shows a Bilibili video's Chinese subtitles, if it has them, as text with timestamps, with TXT and SRT downloads. 10 videos a day without an account.
+
 ## Vocabulary & Dictionaries
 
 - [Pleco](https://www.pleco.com/) - Chinese-English dictionary app with flashcards, handwriting input and camera-based character lookup.
