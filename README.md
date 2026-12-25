@@ -178,6 +178,7 @@ Each language has its own folder with resources organized by skill and CEFR leve
 - [Italian](languages/italian/)
 - [Japanese](languages/japanese/)
 - [Korean](languages/korean/)
+- [Malay](languages/malay/)
 - [Mandarin Chinese](languages/mandarin-chinese/)
 - [Na'vi](languages/navi/)
 - [Persian](languages/persian/)
