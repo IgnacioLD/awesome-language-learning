@@ -4,6 +4,10 @@
 
 Resources for learning Thai, organized by skill.
 
+## Courses
+
+- [Saam](https://saamfluent.com/) - Short Thai lessons for English and Spanish speakers with audio, Thai script, a tone-marked reading guide and spaced reviews, on Android and in the browser. Lessons and reviews are free; an AI voice tutor needs a paid subscription.
+
 ## Reading & Writing
 
 - [tukkae](https://tukkae.app/) - Free web app for learning to read Thai, with the alphabet, tone rules, quizzes and short graded texts. Practice requires a free account.

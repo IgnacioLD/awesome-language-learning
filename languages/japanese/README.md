@@ -7,6 +7,7 @@ Resources for learning Japanese, organized by skill.
 ## Courses
 
 - [Marugoto](https://www.marugoto-online.jp/) - Free online courses from the Japan Foundation, based on real-life communication.
+- [Lingrove](https://lingrove-app.com/en/learn-japanese) - Browser course that starts from hiragana, with short lessons of listening, vocabulary and word-order exercises explained in English. The first lesson needs no account and further lessons are free with an account; paid plans add illustrated stories, review and AI conversation.
 
 ## Grammar
 
