@@ -100,6 +100,7 @@
 - [50Languages](https://www.50languages.com/) - Free beginner courses with native audio in over 50 languages.
 - [Coffee Break Languages](https://coffeebreaklanguages.com/) - Podcast lessons in short episodes that fit into a coffee break.
 - [Easy Languages](https://www.easy-languages.org/) - Street interviews with dual subtitles, recorded in dozens of languages.
+- [kew.me](https://kew.me/) - Free browser courses explained in the learner's own language, in 30 pairs from 15 languages such as Nepali, Bengali, Tagalog, Amharic and Albanian into 12 such as Croatian, Gulf Arabic and Japanese. Lessons are written with AI and read by an AI voice, with exercises and spaced review. No ads and no sign-up.
 
 ### Language Learning Tips
 
