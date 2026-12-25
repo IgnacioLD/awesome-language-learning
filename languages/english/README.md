@@ -13,6 +13,7 @@ Resources for learning English, organized by skill and CEFR level.
 ### A2-B1 (Elementary to Intermediate)
 - [Memrise](https://www.memrise.com/) - English vocabulary courses with mnemonics.
 - [Vocabulary.com](https://www.vocabulary.com/) - Expanding vocabulary through various English levels.
+- [Wavvy Words](https://words.rizeteknoloji.com.tr/) - Arrow-word crosswords for Android with clues in 31 languages and answers in English, 1,100 puzzles from A1 to C2, audio for every word and review puzzles for missed words on later days. Free with ads and a daily puzzle limit; a paid Premium plan removes both.
 
 ### B2-C2 (Upper Intermediate to Advanced)
 - [Cambridge English](https://www.cambridgeenglish.org/) - Official vocabulary lists for advanced levels.
@@ -76,6 +77,7 @@ Resources for learning English, organized by skill and CEFR level.
 
 ### A2-B1 (Elementary to Intermediate)
 - [British Council Writing Skills](https://learnenglish.britishcouncil.org/skills/writing) - Improve writing through exercises and samples.
+- [NewGen Books](https://books.dev/) - Free online library of public-domain classics and non-fiction in the original English, most also in simplified B1, B2 or C1 editions written by a language model, each with a CEFR level measured from its text. Tap a word to see its meaning, listen with the text highlighted, and save words to flashcards. No sign-up needed.
 
 ### B2-C2 (Upper Intermediate to Advanced)
 - [Read Theory](https://readtheory.org/) - Reading comprehension exercises for advanced learners.
