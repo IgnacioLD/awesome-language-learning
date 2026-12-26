@@ -37,6 +37,7 @@ Resources for learning Japanese, organized by skill.
 ## Practice & Immersion
 
 - [Japan Cat](https://japancat.co/) - AI conversation partner for spoken Japanese that corrects your sentences and explains grammar in English, Cantonese or Mandarin, with JLPT N5-N1 levels. Free for 20 messages a month, then paid.
+- [AOVILL JLPT Practice](https://aovill.com/jlpt/) - Ten free practice questions for each JLPT level, N5 to N1, covering kanji, vocabulary, grammar and a short reading, with every answer explained in English. No account needed; listening is not included.
 
 ## Guides & Tips
 
