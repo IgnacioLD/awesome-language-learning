@@ -35,6 +35,7 @@ Resources for learning Korean, organized by skill.
 ## Practice & Immersion
 
 - [MalmoonClick](https://malmoonclick.com/) - Korean learning site with digital textbooks, typing, sentence-order, listening and vocabulary games, a 466-question maze escape room, and an AI tutor that corrects your Korean in conversation. Five game rounds and five AI tutor turns are free without an account, a free account opens more games, and unlimited AI tutoring and live Zoom classes are paid.
+- [Charim Menu Lab](https://charim-menu.wanderinginn16.chatgpt.site/practice) - Practice ordering from Korean menus, check prices in won and answer staff questions. Nine orders, a quiz on 300 menu words and a café worksheet are free without an account. An offline pack is sold separately.
 
 ## Guides & Tips
 
