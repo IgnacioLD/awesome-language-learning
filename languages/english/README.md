@@ -82,6 +82,7 @@ Resources for learning English, organized by skill and CEFR level.
 ### B2-C2 (Upper Intermediate to Advanced)
 - [Read Theory](https://readtheory.org/) - Reading comprehension exercises for advanced learners.
 - [The New York Times](https://www.nytimes.com/) - Advanced articles to improve reading skills.
+- [Speak Shakespeare](https://speakshakespeare.com/) - Browser tool that translates between modern and Shakespearean English, with a 60-word glossary and notes on grammar and usage.
 
 ## Practice & Immersion
 
