@@ -10,6 +10,7 @@ Resources for learning Mandarin Chinese, organized by skill.
 - [Yoyo Chinese](https://www.yoyochinese.com/) - Structured video courses, from pinyin and characters to intermediate conversation.
 - [HelloChinese](https://www.hellochinese.cc/) - Gamified app for learning Mandarin, with handwriting and speaking practice.
 - [Hanlexon](https://hanlexon.com/) - Free HSK 1-6 practice pages with reading questions from the official HSK 3.0 sample papers, no account needed, plus graded readings, a dictionary, flashcards and spaced-repetition review. Full mock tests are paid.
+- [Zigrove](https://zigrove.com/) - Short Mandarin lessons pair character recognition with audio and typed pinyin practice, with a recap of missed tones. The first lesson is open to guests; continuing requires a free account.
 
 ## Grammar
 
