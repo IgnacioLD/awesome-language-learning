@@ -41,6 +41,7 @@
 - [Language Reactor](https://www.languagereactor.com/) - Browser extension that adds dual subtitles and a pop-up dictionary to Netflix and YouTube.
 - [HiNative](https://hinative.com/) - Ask native speakers quick questions about how their language is really used.
 - [LangCorrect](https://langcorrect.com/) - Write in your target language and get free corrections from native speakers.
+- [WinkLingo](https://winklingo.com/en) - Search 200M+ real movie and YouTube lines by phrase or meaning in your native language, with dual subtitles and instant clip playback.
 - [TubeVocab](https://www.tubevocab.com/) - Web app that turns words you click in YouTube subtitles into flashcards with translation, pronunciation and the original sentence, reviewed with spaced repetition. Paid subscription after a small free allowance of 3 videos and 50 cards.
 - [Recordar Palabras](https://recordarpalabras.com/) - Personal vocabulary notebook with short spaced-repetition reviews, on the web, iPhone and Android (APK), with the interface in Spanish and English. On the web and Android you can also find a word by typing it as it sounded and practise by ear, in Spanish, English, French and German. Free with 3 AI uses a month, with a paid plan for more.
 - [Indilingo](https://www.indilingo.ai/) - Web and mobile app for 22 Indian languages and 17 others, with lessons and spoken practice with an AI tutor, taught from English or from another Indian language. Free tier with daily limits, paid Pro plan.
