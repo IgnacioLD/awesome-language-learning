@@ -36,6 +36,10 @@ Resources for learning Korean, organized by skill.
 
 - [MalmoonClick](https://malmoonclick.com/) - Korean learning site with digital textbooks, typing, sentence-order, listening and vocabulary games, a 466-question maze escape room, and an AI tutor that corrects your Korean in conversation. Five game rounds and five AI tutor turns are free without an account, a free account opens more games, and unlimited AI tutoring and live Zoom classes are paid.
 
+## Reading & Writing
+
+- [MyDramaDB](https://mydramadb.com/ko/articles) - Read Korean drama news and reviews, then use the language menu to compare available English editions.
+
 ## Guides & Tips
 
 - [90 Day Korean](https://www.90daykorean.com/) - Guides and articles for learning Korean efficiently, from Hangul to conversation.
