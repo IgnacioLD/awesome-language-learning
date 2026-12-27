@@ -9,6 +9,7 @@ Resources for learning English, organized by skill and CEFR level.
 ### A0-A1 (Beginner)
 - [Duolingo English](https://www.duolingo.com/course/en/us/Learn-English-US) - Interactive vocabulary lessons for beginners.
 - [BBC Learning English](https://www.bbc.co.uk/learningenglish) - English resources, including vocabulary.
+- [Verba: Vocabulary Widget](https://verbavocab.com/) - iPhone and Apple Watch app that shows a word with its meaning and an example sentence on the Lock Screen and Home Screen, with daily spaced-repetition review and meanings in English, Turkish, Spanish, German or French. Nearly 900 A1-A2 English words are free without an account or ads; B1-C2 words and other languages are paid.
 
 ### A2-B1 (Elementary to Intermediate)
 - [Memrise](https://www.memrise.com/) - English vocabulary courses with mnemonics.
