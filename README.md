@@ -92,6 +92,7 @@
 - [Beeblio](https://beebl.io/) - Reader in 14 languages that writes AI short stories, dialogues and articles from the words you already know, measured against a frequency list, with a few new words each time. Tap a word for its meaning and audio; saved words go into spaced repetition. Web, iOS and Android. Free with a few readings a day; paid Plus adds unlimited readings and simplifying your own texts.
 - [VibeWords](https://vibewords-app.netlify.app/) - Free flashcard app for iPhone and iPad for vocabulary you add yourself in Arabic, English, Hindi, Japanese, Brazilian Portuguese, Russian, Spanish or Chinese, reviewed in both directions on a fixed spaced-repetition schedule. No account or in-app purchases; your words stay on the device.
 - [PairSubs](https://pairsubs.com/) - Browser extension for Chrome and Firefox on desktop that shows two subtitle lines on Netflix and YouTube, with the translation line blurred on request and word lookups on tap. Free with 40 lookups a day and 25 saved words; unlimited saved words and Anki export are paid.
+- [Taalhammer extension](https://www.taalhammer.com/language-learning-extension/) - Chrome extension that saves sentences from YouTube, Netflix, Prime Video, Disney+ and HBO Max subtitles, or from any web page, as flashcards with a translation, reviewed with spaced repetition in the Taalhammer app on the web, iOS and Android. The extension is free and needs a free account; the app has a free start and paid plans.
 
 ### Free Courses & Audio
 
