@@ -14,6 +14,7 @@ Resources for learning French, organized by skill.
 - [InnerFrench](https://innerfrench.com/) - Podcast about interesting topics, spoken clearly at natural speed for intermediate learners.
 - [News in Slow French](https://www.newsinslowfrench.com/) - Weekly news read at a slower pace, with transcripts and grammar notes.
 - [Francais Authentique](https://francaisauthentique.com/) - Podcast about learning French, spoken in clear and natural French.
+- [TCF Trainer](https://www.tcftrainer.com/en/listening) - Practise French listening for TCF Canada with audio questions, transcripts and explanations in English or French.
 
 ## Grammar
 
