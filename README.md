@@ -92,6 +92,7 @@
 - [Beeblio](https://beebl.io/) - Reader in 14 languages that writes AI short stories, dialogues and articles from the words you already know, measured against a frequency list, with a few new words each time. Tap a word for its meaning and audio; saved words go into spaced repetition. Web, iOS and Android. Free with a few readings a day; paid Plus adds unlimited readings and simplifying your own texts.
 - [VibeWords](https://vibewords-app.netlify.app/) - Free flashcard app for iPhone and iPad for vocabulary you add yourself in Arabic, English, Hindi, Japanese, Brazilian Portuguese, Russian, Spanish or Chinese, reviewed in both directions on a fixed spaced-repetition schedule. No account or in-app purchases; your words stay on the device.
 - [PairSubs](https://pairsubs.com/) - Browser extension for Chrome and Firefox on desktop that shows two subtitle lines on Netflix and YouTube, with the translation line blurred on request and word lookups on tap. Free with 40 lookups a day and 25 saved words; unlimited saved words and Anki export are paid.
+- [Trilango](https://trilango.com/) - Web app for learning English, Spanish or French from A1 to C2, with graded stories read aloud, verb conjugation tables, vocabulary lists, grammar lessons, short games and exam practice (IELTS, TEF Canada, TCF Canada, DELF). Much of it is free in the browser without an account; some exam practice is reserved for a paid tier that is not yet open.
 
 ### Free Courses & Audio
 
