@@ -21,3 +21,7 @@ Resources for learning Russian, organized by skill.
 ## Listening
 
 - [Real Russian Club](https://realrussianclub.com/) - YouTube lessons and a podcast about the Russian language and culture.
+
+## Reading & Writing
+
+- [CursiveGenerator.work](https://cursivegenerator.work/cyrillic-cursive-generator/) - Free browser tool for comparing Russian handwriting forms and printing practice sheets for your own Cyrillic words.
