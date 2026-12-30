@@ -23,3 +23,7 @@ Resources for learning French, organized by skill.
 ## Pronunciation
 
 - [Parle: French é vs è](https://getparle.app/blog/french-e-vs-e-pronunciation/) - Free English-language guide to French é and è with synthesized audio, a five-minute practice routine and a printable worksheet with answers.
+
+## Practice & Immersion
+
+- [ParleCoach](https://parlecoach.com/) - Practice for the TEF Canada and TCF Canada tests in all four skills, with AI feedback and an estimated CLB level for speaking and writing. Free to try without an account, paid plans for more.
