@@ -29,6 +29,7 @@ Resources for learning Spanish, organized by skill.
 ## Reading & Writing
 
 - [Reading in Spanish](https://readinginspanish.com/) - Free graded texts from A1 to B2 with tap-to-translate words, English versions and comprehension questions, plus 65 public-domain books in EPUB and PDF. No sign-up.
+- [Sorbito](https://sorbito.app/) - iPhone app with one short real news story a day, retold with AI at A2, B1 or B2, with the English for any word you press. The first story is free, then a subscription. The site has a free reading level test, no sign-up.
 
 ## Practice & Immersion
 
