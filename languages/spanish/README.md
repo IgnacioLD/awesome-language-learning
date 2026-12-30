@@ -34,3 +34,4 @@ Resources for learning Spanish, organized by skill.
 
 - [Guía Extranjeros DELE Practice Exams](https://guiaextranjeros.es/en/simulacro-dele/) - Free DELE A1 to B2 mock exams with synthetic-voice audio and the official timing. The full exams require confirming an email address.
 - [RateMySpanish](https://ratemyspanish.com/) - Daily Spanish translation exercise where an AI tutor rates how natural each answer sounds from 1 to 10 and corrects it. The daily challenge is free with no account; a paid pass adds grammar courses and extra rounds.
+- [Hola Town](https://holatown.com/learn-spanish-game) - browser game for beginner Spanish (A0 to A1), a 3D town with everyday conversations and audio. First mission free, no sign-up.
