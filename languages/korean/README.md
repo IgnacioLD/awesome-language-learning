@@ -31,6 +31,7 @@ Resources for learning Korean, organized by skill.
 ## Reading & Writing
 
 - [Wagzak Hangul & ABC](https://wagzak.io/en/hangul) - iOS and Android app for writing Hangul by hand, with the stroke order of 51 letters, then tracing of 719 syllables and 2,169 Korean words with a picture and audio. Screens and word meanings in 51 languages. Free with ads; a subscription removes the ads and unlocks all words.
+- [Lost in Seoul](https://locin.dev/lost-in-seoul) - Short browser game where you find your hotel at night by working out Hangul from street signs, most of them English loanwords, then read four photos of real signs. Introduces 21 of the 24 basic letters. Free, no sign-up.
 
 ## Practice & Immersion
 
