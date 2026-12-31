@@ -10,6 +10,7 @@ Resources for learning Mandarin Chinese, organized by skill.
 - [Yoyo Chinese](https://www.yoyochinese.com/) - Structured video courses, from pinyin and characters to intermediate conversation.
 - [HelloChinese](https://www.hellochinese.cc/) - Gamified app for learning Mandarin, with handwriting and speaking practice.
 - [Hanlexon](https://hanlexon.com/) - Free HSK 1-6 practice pages with reading questions from the official HSK 3.0 sample papers, no account needed, plus graded readings, a dictionary, flashcards and spaced-repetition review. Full mock tests are paid.
+- [Panda Ink Press HSK 3.0 Starter Pack](https://panda-ink.cc/free/) - Free 16-page printable sample for HSK 1 (HSK 3.0), with vocabulary, stroke-order exercises and two Practice Tests pages, in Simplified Chinese with pinyin and English explanations.
 
 ## Grammar
 
