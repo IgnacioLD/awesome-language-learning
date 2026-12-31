@@ -39,6 +39,7 @@ Resources for learning English, organized by skill and CEFR level.
 
 ### A0-A1 (Beginner)
 - [BBC Learning English Pronunciation](https://www.bbc.co.uk/learningenglish/english/features/pronunciation) - Basics of English sounds.
+- [Echo Grove](https://icodewoodsgames.github.io/echo-grove/) - Browser game for Chinese-speaking beginners that teaches six English vowels by comparing similar-sounding words, with human recordings and optional recording of your own voice to compare. Interface in Simplified Chinese only. Chapter 1 is free without an account; later chapters are not open yet. Illustrations, music and some character greetings are AI-generated.
 
 ### A2-B1 (Elementary to Intermediate)
 - [Sounds of Speech](http://soundsofspeech.uiowa.edu/) - Interactive phonetic charts and explanations.
