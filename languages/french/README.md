@@ -8,6 +8,7 @@ Resources for learning French, organized by skill.
 
 - [TV5Monde Apprendre](https://apprendre.tv5monde.com/) - Free exercises and video lessons from the French broadcaster, sorted by level from A1 to B2.
 - [RFI Francais facile](https://francaisfacile.rfi.fr/) - News-based exercises from Radio France Internationale, including the daily Journal en francais facile.
+- [CatCasa](https://jason-shen2.github.io/catcasa-rental-data/fle-logement/) - Free A2–B1 French lesson on reading a room advert and arranging a key handover, with a quiz, two printable role cards and answers.
 
 ## Listening
 
