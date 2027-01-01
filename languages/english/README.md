@@ -21,6 +21,7 @@ Resources for learning English, organized by skill and CEFR level.
 - [Lexkite](https://lexkite.com/en/) - Free English vocabulary app with spaced-repetition flashcards, word meanings in 15 languages and a level test.
 - [IDEA.org dictionary](https://www.idea.org/) - Free English dictionary that groups related words by each sense of a word, with AI-written definitions. Some pages may show ads.
 - [EnglishReference](https://englishreference.com/) - Free English dictionary and reference site for EFL learners and teachers with CEFR A1-C2 levels, collocations, common pitfalls, idioms, grammar guides and L1 guides for Spanish, French and Portuguese speakers. Free on the web with ads.
+- [Word Atlas](https://0xlei.tech/words/) - Visual English vocabulary tool with 7,298 illustrated B2-C2, IELTS and academic words, UK and US voiced example sentences, semantic word-family graphs and FSRS-6 spaced repetition. Free open-source web explorer with no login required; companion iOS app has a free daily tier and optional paid Pro.
 
 ## Grammar
 
