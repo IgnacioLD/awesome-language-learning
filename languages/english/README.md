@@ -69,6 +69,7 @@ Resources for learning English, organized by skill and CEFR level.
 
 ### B2-C2 (Upper Intermediate to Advanced)
 - [TED Talks](https://www.ted.com/) - Watch and listen to presentations on a wide range of topics. Use subtitles for support.
+- [Valid English](https://validenglish.com/en) - Podcast intensive listening app for web, Android (APK), and iOS indexing 250,000+ English podcasts with word-level Whisper transcripts, 5-level Plain English explanations, speaker tracking across shows, and anti-DAI FSRS audio flashcards. Offers a 14-day free Pro trial with no credit card required; paid Pro subscription after the trial.
 
 ## Reading & Writing
 
