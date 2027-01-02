@@ -25,3 +25,4 @@ Resources for learning Mandarin Chinese, organized by skill.
 - [Pleco](https://www.pleco.com/) - Chinese-English dictionary app with flashcards, handwriting input and camera-based character lookup.
 - [Hanzilla](https://hanzilla.app/) - Free iOS app for practising handwriting of vocabulary from HSK and common textbooks, with web stroke-order pages for individual characters.
 - [HSK Prep](https://hsk3prep.com/) - HSK 3.0 word lists for levels 1-9 with pinyin and English, free CSV, Excel and Anki downloads, flashcards and mock tests. HSK 1-2 and one full HSK 3 practice paper are free; the other levels need a one-time paid pass.
+- [HanziMate](https://hanzimate.com/) - Visual Chinese character studio featuring stroke-highlighted comparisons for 216 look-alike character groups, phonetic family trees, HSK 3.0 vocabulary lists, and stroke-order practice in English, Spanish, and Portuguese. Core comparisons, lookups, and tools are free; synced Pro review is paid.
