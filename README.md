@@ -92,6 +92,7 @@
 - [Beeblio](https://beebl.io/) - Reader in 14 languages that writes AI short stories, dialogues and articles from the words you already know, measured against a frequency list, with a few new words each time. Tap a word for its meaning and audio; saved words go into spaced repetition. Web, iOS and Android. Free with a few readings a day; paid Plus adds unlimited readings and simplifying your own texts.
 - [VibeWords](https://vibewords-app.netlify.app/) - Free flashcard app for iPhone and iPad for vocabulary you add yourself in Arabic, English, Hindi, Japanese, Brazilian Portuguese, Russian, Spanish or Chinese, reviewed in both directions on a fixed spaced-repetition schedule. No account or in-app purchases; your words stay on the device.
 - [PairSubs](https://pairsubs.com/) - Browser extension for Chrome and Firefox on desktop that shows two subtitle lines on Netflix and YouTube, with the translation line blurred on request and word lookups on tap. Free with 40 lookups a day and 25 saved words; unlimited saved words and Anki export are paid.
+- [LingLea](https://linglea.com/) - Short texts with audio, listening exercises, dictations, grammar pages and level tests for English, Spanish and Lithuanian from A1 to C2, with a translation for any word you tap and worksheets to print. Written with AI and read by AI voices. Free on the web without an account.
 
 ### Free Courses & Audio
 
@@ -178,6 +179,7 @@ Each language has its own folder with resources organized by skill and CEFR leve
 - [Italian](languages/italian/)
 - [Japanese](languages/japanese/)
 - [Korean](languages/korean/)
+- [Lithuanian](languages/lithuanian/)
 - [Malay](languages/malay/)
 - [Mandarin Chinese](languages/mandarin-chinese/)
 - [Na'vi](languages/navi/)
